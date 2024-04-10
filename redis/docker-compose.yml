@@ -1,6 +1,6 @@
 # docker compose file for redis and redis-insight with port mapping
 
-version: '3.7'
+version: '3.8'
 
 services:
   redis:
@@ -17,7 +17,7 @@ services:
     image: redislabs/redisinsight:latest
     container_name: redisinsight
     ports:
-      - 8001:8001
+      - 5540:5540
     volumes:
       - redisinsight-data:/db
 
