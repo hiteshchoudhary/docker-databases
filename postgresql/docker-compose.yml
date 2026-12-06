@@ -1,10 +1,10 @@
 version: '3'
 services:
   db:
-    image: postgres
+    image: postgres:18
     restart: always
     volumes:
-      - ./data/db:/var/lib/postgresql/data
+      - ./data/pg18:/var/lib/postgresql
     ports:
       - 5432:5432  # make sure you don't have another container running on 5432
 

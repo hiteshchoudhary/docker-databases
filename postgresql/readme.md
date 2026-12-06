@@ -12,6 +12,18 @@ docker-compose up
 docker-compose -f ./postgresql/docker-compose.yml up
 ```
 
+### Upgrading an existing database
+
+This configuration runs PostgreSQL 18 and stores its files under `./data/pg18`
+(relative to this Compose file). PostgreSQL 18 uses a versioned data directory
+inside the `/var/lib/postgresql` mount.
+
+If you already have a database under `./data/db`, keep that directory. To
+migrate it, start the old database with its original PostgreSQL major version
+and mount, export it with `pg_dump`, then restore the dump into the new
+PostgreSQL 18 database. See the [official image notes on
+`PGDATA`](https://hub.docker.com/_/postgres#pgdata).
+
 # Access Adminer
 
 - Go to `http://localhost:8080` to access Adminer portal.
