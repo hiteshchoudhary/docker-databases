@@ -14,7 +14,7 @@ docker-compose -f ./redis/docker-compose.yml up
 
 # Access Redis Insight dashboard
 
-- Go to `http://localhost:8001` to access the Redis Insight.
+- Go to `http://localhost:5540` to access the Redis Insight.
 - Accept the necessary T&Cs.
 - Click on **"I already have a database"**
 - Click on **"Connect to Redis database"**
